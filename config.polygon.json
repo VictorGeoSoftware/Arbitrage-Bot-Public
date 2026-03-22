@@ -1,0 +1,53 @@
+{
+    "PROJECT_SETTINGS": {
+        "isLocal": false,
+        "isDeployed": false,
+        "shadowMode": true,
+        "shadowLogPath": "./shadow-trades/polygon/",
+        "ARBITRAGE_ADDRESS": "",
+        "PRICE_UNITS": 4,
+        "PRICE_DIFFERENCE": 0.2,
+        "GAS_LIMIT": 600000,
+        "GAS_PRICE": 1e-8,
+        "LIQUIDITY_THRESHOLD": 50000,
+        "TIMEOUT_MS": 2000,
+        "AMOUNT_TO_MANIPULATE": "1.0"
+    },
+    "TOKENS": {
+        "ARB_FOR": "0x7ceB23fD6bC0adD59E62ac25578270cFf1b9f619",
+        "ARB_AGAINST": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174"
+    },
+    "UNISWAP": {
+        "FACTORY_V3": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+        "ROUTER_V3":  "0xE592427A0AEce92De3Edee1F18E0157C05861564",
+        "QUOTER_V3":  "0xb27308f9F90D607463bb33eA1BeBb41C27CE5AB6",
+        "FEE": 3000
+    },
+    "QUICKSWAP": {
+        "FACTORY_V3": "0x411b0fAcC3489691f28ad58c47006AF5E3Ab3A28",
+        "ROUTER_V3": "0xf5b509bB0909a69B1c207E495f687a596C168E12",
+        "QUOTER_V3": "0xa15F0D7377B2A0C0c10db057f641beD21028FC89",
+        "FEE": 500
+    },
+    "SUSHISWAP": {
+        "FACTORY_V3": "0x917933899c6a5F8E37F31E19f92CdBFF7e8FF0e2",
+        "ROUTER_V3": "0x3a23F943181408EAC424116Af7b7790c94Cb97a5",
+        "QUOTER_V3": "0x0524E833cCD057e4d7A296e3aaAb9f7675964Ce1",
+        "FEE": 3000
+    },
+    "COMMON_TOKENS": {
+        "WETH": "0x7ceB23fD6bC0adD59E62ac25578270cFf1b9f619",
+        "WMATIC": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+        "USDC": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174",
+        "USDT": "0xc2132D05D31c914a87C6611C10748AEb04B58e8F",
+        "DAI": "0x8f3Cf7ad23Cd3CaDbD9735AFf958023239c6A063",
+        "WBTC": "0x1BFD67037B42Cf73acF2047067bd4F2C47D9BfD6"
+    },
+    "TRADING_PAIRS": [
+        {
+            "name": "WETH/USDC",
+            "token0": "0x7ceB23fD6bC0adD59E62ac25578270cFf1b9f619",
+            "token1": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174"
+        }
+    ]
+}

@@ -1,0 +1,1517 @@
+{
+  "_notice": "V2 DEX support has been removed. This file previously contained V2 arbitrage opportunities. Use monitor_v3.js for V3 monitoring.",
+  "opportunities": [
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0xfC30caa91A9c94fBAB569a39fB831349e1c03451",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369751558,
+      "id": "17555283055713maj2ckb5",
+      "timestamp": "2025-08-18T14:45:05.571Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.06400645162,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999469227976",
+          "reserve1": "90804428692249419084677"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695691993414,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369751558,
+      "id": "17555283055698ku0kp0tu",
+      "timestamp": "2025-08-18T14:45:05.569Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369751438,
+      "id": "17555282764187bpyh0n14",
+      "timestamp": "2025-08-18T14:44:36.418Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.06400645162,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999469227976",
+          "reserve1": "90804428692249419084677"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695691993414,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369751438,
+      "id": "1755528276417owfgrfihl",
+      "timestamp": "2025-08-18T14:44:36.417Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369751387,
+      "id": "1755528263396fkk4nr57h",
+      "timestamp": "2025-08-18T14:44:23.396Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.06400645162,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999469227976",
+          "reserve1": "90804428692249419084677"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695691993414,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369751387,
+      "id": "1755528263395zz2yxvbbg",
+      "timestamp": "2025-08-18T14:44:23.395Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369751200,
+      "id": "1755528216744szark9wg6",
+      "timestamp": "2025-08-18T14:43:36.744Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.06400645162,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999469227976",
+          "reserve1": "90804428692249419084677"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695691993414,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369751200,
+      "id": "1755528216743cjbeyfvu9",
+      "timestamp": "2025-08-18T14:43:36.743Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369751079,
+      "id": "17555281873834jjc1ia5v",
+      "timestamp": "2025-08-18T14:43:07.383Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.06400645162,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999469227976",
+          "reserve1": "90804428692249419084677"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695691993414,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369751079,
+      "id": "17555281873828p679b3m4",
+      "timestamp": "2025-08-18T14:43:07.382Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369750959,
+      "id": "1755528156450w3551we55",
+      "timestamp": "2025-08-18T14:42:36.450Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.06400645162,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999469227976",
+          "reserve1": "90804428692249419084677"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695691993414,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369750959,
+      "id": "1755528156450pce07hkd4",
+      "timestamp": "2025-08-18T14:42:36.450Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369750840,
+      "id": "1755528129219xcv43v6f2",
+      "timestamp": "2025-08-18T14:42:09.219Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.06400645162,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999469227976",
+          "reserve1": "90804428692249419084677"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695691993414,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369750840,
+      "id": "1755528129218xgxu31n7h",
+      "timestamp": "2025-08-18T14:42:09.218Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369750720,
+      "id": "1755528096860uqx34i2xl",
+      "timestamp": "2025-08-18T14:41:36.860Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.06400645162,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999469227976",
+          "reserve1": "90804428692249419084677"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695691993414,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369750720,
+      "id": "1755528096859rvplvxcxd",
+      "timestamp": "2025-08-18T14:41:36.859Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369750600,
+      "id": "1755528067677ka1lch1wu",
+      "timestamp": "2025-08-18T14:41:07.677Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.06400645162,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999469227976",
+          "reserve1": "90804428692249419084677"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695691993414,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369750600,
+      "id": "1755528067676zj30vdug3",
+      "timestamp": "2025-08-18T14:41:07.676Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369750474,
+      "id": "1755528037452gh4dyxzum",
+      "timestamp": "2025-08-18T14:40:37.452Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.06400645162,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999469227976",
+          "reserve1": "90804428692249419084677"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695691993414,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369750474,
+      "id": "1755528037452gdfidirut",
+      "timestamp": "2025-08-18T14:40:37.452Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369750355,
+      "id": "1755528007434xxpk3f0s9",
+      "timestamp": "2025-08-18T14:40:07.434Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.06400645162,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999469227976",
+          "reserve1": "90804428692249419084677"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695691993414,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369750355,
+      "id": "1755528007434gi5qb6j9b",
+      "timestamp": "2025-08-18T14:40:07.434Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369750235,
+      "id": "1755527977155x23jwopq2",
+      "timestamp": "2025-08-18T14:39:37.155Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.06400645162,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999469227976",
+          "reserve1": "90804428692249419084677"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695691993414,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369750235,
+      "id": "1755527977154k9umbz59p",
+      "timestamp": "2025-08-18T14:39:37.154Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369750116,
+      "id": "1755527947160yat3ce45q",
+      "timestamp": "2025-08-18T14:39:07.160Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.064006451621,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999469226816",
+          "reserve1": "90804428692249428813397"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695691993636,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369750116,
+      "id": "17555279471592hbrguutz",
+      "timestamp": "2025-08-18T14:39:07.159Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369749996,
+      "id": "17555279173602em6edoos",
+      "timestamp": "2025-08-18T14:38:37.360Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.064006451621,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999469226816",
+          "reserve1": "90804428692249428813397"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695691993636,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369749996,
+      "id": "1755527917355hcf4s1efe",
+      "timestamp": "2025-08-18T14:38:37.355Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369749876,
+      "id": "1755527887662lms0n16zr",
+      "timestamp": "2025-08-18T14:38:07.662Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.064006451621,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999469226816",
+          "reserve1": "90804428692249428813397"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695691993636,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369749876,
+      "id": "1755527887661uepzcih14",
+      "timestamp": "2025-08-18T14:38:07.661Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369749756,
+      "id": "17555278574184wgd7i3d3",
+      "timestamp": "2025-08-18T14:37:37.418Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.064006451621,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999469226816",
+          "reserve1": "90804428692249428813397"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695691993636,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369749756,
+      "id": "17555278574177kwx712aq",
+      "timestamp": "2025-08-18T14:37:37.417Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369748799,
+      "id": "1755527618060drqi8k4tq",
+      "timestamp": "2025-08-18T14:33:38.060Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.064006457396,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999465515815",
+          "reserve1": "90804428692280552339803"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695692695723,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369748799,
+      "id": "1755527618059w8a77t45c",
+      "timestamp": "2025-08-18T14:33:38.060Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "SushiSwap V2"
+      },
+      "prices": {
+        "SushiSwap V2": 8412.0566401984,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "SushiSwap V2": {
+          "reserve0": "14504140142288133886",
+          "reserve1": "122009648394303065686216"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.263480019316221,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on SushiSwap V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369748679,
+      "id": "1755527588878iglgb9pg5",
+      "timestamp": "2025-08-18T14:33:08.878Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Trader Joe V2",
+        "sellTo": "Camelot V2"
+      },
+      "prices": {
+        "Camelot V2": 8412.064006457396,
+        "Trader Joe V2": 8225.865811147316
+      },
+      "liquidity": {
+        "Camelot V2": {
+          "reserve0": "10794547999465515815",
+          "reserve1": "90804428692280552339803"
+        },
+        "Trader Joe V2": {
+          "reserve0": "9263245714922979",
+          "reserve1": "76198216226641816480"
+        }
+      },
+      "priceDifference": 2.2635695692695723,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Trader Joe V2, Sell on Camelot V2",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 369748679,
+      "id": "1755527588877lui8b6n04",
+      "timestamp": "2025-08-18T14:33:08.877Z"
+    }
+  ]
+}

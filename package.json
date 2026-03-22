@@ -1,0 +1,32 @@
+{
+  "name": "trading_bot_v3",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "node bot_v3.js",
+    "test": "node --test tests/**/*.test.js",
+    "test:watch": "node --test --watch tests/**/*.test.js",
+    "test:coverage": "node --test --experimental-test-coverage tests/**/*.test.js",
+    "stats": "node view-shadow-trades.js summary",
+    "stats:week": "node view-shadow-trades.js summary 7",
+    "trades": "node view-shadow-trades.js list",
+    "trades:profitable": "node view-shadow-trades.js profitable"
+  },
+  "dependencies": {
+    "@balancer-labs/v2-interfaces": "0.4.0",
+    "@uniswap/v3-core": "1.0.1",
+    "@uniswap/v3-periphery": "1.4.4",
+    "better-sqlite3": "^12.5.0",
+    "big.js": "^6.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "ethers": "^6.13.0",
+    "express": "^4.18.2",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "5.0.0",
+    "@openzeppelin/contracts": "^5.3.0",
+    "hardhat": "2.24.2"
+  }
+}

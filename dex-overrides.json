@@ -1,0 +1,34 @@
+{
+  "_comment": "DEX-specific overrides for flash loan parameters and execution settings",
+  "_description": "This file allows you to customize flash loan amounts and trading parameters per DEX. If a DEX is not listed here, it will use the default settings from config.json",
+  
+  "SUSHISWAP": {
+    "enabled": true,
+    "MIN_FLASH_LOAN_AMOUNT": "0.01",
+    "DEFAULT_FLASH_LOAN_AMOUNT": "0.05",
+    "MAX_FLASH_LOAN_AMOUNT": "0.2",
+    "SLIPPAGE_TOLERANCE": 1.5,
+    "MIN_PROFIT_AFTER_SLIPPAGE": 0.1,
+    "notes": "SushiSwap V3 - extremely low liquidity, relaxed for shadow mode testing"
+  },
+  
+  "UNISWAP": {
+    "enabled": true,
+    "MIN_FLASH_LOAN_AMOUNT": "0.5",
+    "DEFAULT_FLASH_LOAN_AMOUNT": "3",
+    "MAX_FLASH_LOAN_AMOUNT": "20",
+    "SLIPPAGE_TOLERANCE": 0.6,
+    "MIN_PROFIT_AFTER_SLIPPAGE": 0.01,
+    "notes": "Uniswap V3 - deepest liquidity, conservative amounts for shadow mode"
+  },
+  
+  "PANCAKESWAP": {
+    "enabled": true,
+    "MIN_FLASH_LOAN_AMOUNT": "0.2",
+    "DEFAULT_FLASH_LOAN_AMOUNT": "1.5",
+    "MAX_FLASH_LOAN_AMOUNT": "8",
+    "SLIPPAGE_TOLERANCE": 0.8,
+    "MIN_PROFIT_AFTER_SLIPPAGE": 0.01,
+    "notes": "PancakeSwap V3 - moderate liquidity, relaxed for shadow mode testing"
+  }
+}

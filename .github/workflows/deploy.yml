@@ -1,0 +1,161 @@
+name: Deploy to Development
+
+on:
+  push:
+    branches:
+      - develop
+  workflow_dispatch:  # Allows manual triggering from GitHub UI
+
+jobs:
+  deploy:
+    name: Deploy to Vultr Server
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # Full history for git operations
+      
+      - name: Deploy to server via SSH
+        uses: appleboy/ssh-action@v1.0.3
+        env:
+          REMOTE_DIR: /opt/arbitrage-bot
+          BRANCH: ${{ github.ref_name }}
+          COMMIT_HASH: ${{ github.sha }}
+        with:
+          host: ${{ secrets.VM_HOST }}
+          username: ${{ secrets.VM_USER }}
+          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          port: 22
+          command_timeout: 10m
+          envs: REMOTE_DIR,BRANCH,COMMIT_HASH
+          script: |
+            set -e
+            echo "🚀 Starting deployment to $VM_HOST..."
+            echo "📦 Branch: $BRANCH"
+            echo "📝 Commit: ${COMMIT_HASH:0:7}"
+            echo ""
+            
+            # Fix Git ownership issue
+            git config --global --add safe.directory $REMOTE_DIR 2>/dev/null || true
+            
+            # Ensure directory exists and has correct ownership
+            if [ ! -d $REMOTE_DIR ]; then
+              echo "📁 Creating directory $REMOTE_DIR..."
+              mkdir -p $REMOTE_DIR
+            fi
+            
+            # Fix ownership if needed (run as root)
+            if [ "$(stat -c '%U' $REMOTE_DIR 2>/dev/null || stat -f '%Su' $REMOTE_DIR)" != "$USER" ]; then
+              echo "🔧 Fixing directory ownership..."
+              chown -R $USER:$USER $REMOTE_DIR 2>/dev/null || sudo chown -R $USER:$USER $REMOTE_DIR || true
+            fi
+            
+            cd $REMOTE_DIR
+            
+            # Check if git repository exists
+            if [ ! -d .git ]; then
+              echo "⚠️  Git repository not found. Cloning..."
+              cd ..
+              rm -rf arbitrage-bot
+              git clone ${{ secrets.REPO_URL }} arbitrage-bot
+              cd arbitrage-bot
+              # Ensure ownership after clone
+              chown -R $USER:$USER . 2>/dev/null || sudo chown -R $USER:$USER . || true
+            else
+              echo "📥 Pulling latest changes..."
+              git fetch origin
+              
+              # Check for local changes
+              if ! git diff-index --quiet HEAD --; then
+                echo "⚠️  Local changes detected:"
+                git status --short
+                echo ""
+                echo "🔄 Stashing local changes..."
+                git stash push -m "Auto-stash before deployment $(date +%Y%m%d_%H%M%S)"
+              fi
+              
+              # Check for untracked files (but preserve important runtime files)
+              if [ -n "$(git ls-files --others --exclude-standard)" ]; then
+                echo "🧹 Cleaning untracked files (preserving runtime files)..."
+                
+                # Backup important files
+                BACKUP_DIR=$(mktemp -d)
+                [ -f .env ] && cp .env "$BACKUP_DIR/.env" && echo "   ✓ Backed up .env"
+                [ -f .env.local ] && cp .env.local "$BACKUP_DIR/.env.local" && echo "   ✓ Backed up .env.local"
+                [ -d shadow-trades ] && cp -r shadow-trades "$BACKUP_DIR/shadow-trades" && echo "   ✓ Backed up shadow-trades/"
+                
+                # Clean untracked files
+                git clean -fd
+                
+                # Restore backed up files
+                [ -f "$BACKUP_DIR/.env" ] && mv "$BACKUP_DIR/.env" .env && echo "   ✓ Restored .env"
+                [ -f "$BACKUP_DIR/.env.local" ] && mv "$BACKUP_DIR/.env.local" .env.local && echo "   ✓ Restored .env.local"
+                [ -d "$BACKUP_DIR/shadow-trades" ] && mv "$BACKUP_DIR/shadow-trades" shadow-trades && echo "   ✓ Restored shadow-trades/"
+                
+                rm -rf "$BACKUP_DIR"
+              fi
+              
+              git checkout $BRANCH || git checkout -b $BRANCH origin/$BRANCH
+              git reset --hard origin/$BRANCH
+              git pull origin $BRANCH
+            fi
+            
+            # Show current commit
+            echo ""
+            echo "✅ Current commit: $(git rev-parse --short HEAD)"
+            echo "📋 Commit message: $(git log -1 --pretty=%B)"
+            echo ""
+            
+            # Verify .env file exists
+            echo "🔍 Verifying environment configuration..."
+            if [ ! -f .env ]; then
+              echo "⚠️  WARNING: .env file not found!"
+              echo "   The bot may fail to start without environment variables."
+              echo "   Please create .env file with required variables:"
+              echo "   - PRIVATE_KEY"
+              echo "   - ALCHEMY_API_KEY"
+              echo "   - RPC_URL"
+              echo ""
+            else
+              echo "   ✓ .env file present"
+            fi
+            
+            # Install/update dependencies
+            echo "📦 Installing dependencies..."
+            npm install --production 2>&1 | tail -3
+            
+            # Restart bot with PM2
+            if pm2 list | grep -q "arbitrage-bot"; then
+              echo ""
+              echo "🔄 Restarting bot with PM2..."
+              pm2 restart arbitrage-bot
+              pm2 save
+              echo ""
+              echo "✅ Bot restarted successfully"
+            else
+              echo ""
+              echo "⚠️  Bot not running. Starting with PM2..."
+              pm2 start bot_v3.js --name arbitrage-bot
+              pm2 save
+              echo "✅ Bot started successfully"
+            fi
+            
+            echo ""
+            echo "✨ Deployment completed successfully!"
+            
+      - name: Post deployment status
+        if: always()
+        run: |
+          if [ ${{ job.status }} == 'success' ]; then
+            echo "✅ Deployment successful"
+          else
+            echo "❌ Deployment failed"
+            exit 1
+          fi
+      
+      - name: Notify on failure
+        if: failure()
+        run: |
+          echo "::error::Deployment to development failed. Check the logs above for details."

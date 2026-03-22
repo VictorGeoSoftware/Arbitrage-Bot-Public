@@ -1,0 +1,169 @@
+{
+  "HIGH_LIQUIDITY_PAIRS": {
+    "description": "Best for consistent arbitrage opportunities with minimal slippage",
+    "recommended_pool_fee": [500, 3000],
+    "pairs": [
+      {
+        "name": "WETH/USDC",
+        "ARB_FOR": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+        "ARB_AGAINST": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "note": "Most liquid pair on Arbitrum"
+      },
+      {
+        "name": "WETH/USDT", 
+        "ARB_FOR": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+        "ARB_AGAINST": "0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9",
+        "note": "Second most liquid pair"
+      },
+      {
+        "name": "ARB/USDC",
+        "ARB_FOR": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "ARB_AGAINST": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "note": "Native Arbitrum token with high volume"
+      },
+      {
+        "name": "WBTC/WETH",
+        "ARB_FOR": "0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f",
+        "ARB_AGAINST": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+        "note": "Major crypto pair with good liquidity"
+      }
+    ]
+  },
+  "MEDIUM_LIQUIDITY_PAIRS": {
+    "description": "Good for testing with moderate arbitrage opportunities",
+    "recommended_pool_fee": [3000, 10000],
+    "pairs": [
+      {
+        "name": "UNI/WETH",
+        "ARB_FOR": "0xFa7F8980b0f1E64A2062791cc3b0871572f1F7f0",
+        "ARB_AGAINST": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+        "note": "Your current configuration - DeFi blue chip"
+      },
+      {
+        "name": "LINK/WETH",
+        "ARB_FOR": "0xf97f4df75117a78c1A5a0DBb814Af92458539FB4",
+        "ARB_AGAINST": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+        "note": "Oracle token with steady volume"
+      },
+      {
+        "name": "ARB/WETH",
+        "ARB_FOR": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+        "ARB_AGAINST": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+        "note": "Native token with good volume"
+      },
+      {
+        "name": "GMX/WETH",
+        "ARB_FOR": "0xfc5A1A6EB076a2C7aD06eD22C90d7E710E35ad0a",
+        "ARB_AGAINST": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+        "note": "Leading perpetual exchange token - high volume"
+      },
+      {
+        "name": "GMX/USDC",
+        "ARB_FOR": "0xfc5A1A6EB076a2C7aD06eD22C90d7E710E35ad0a",
+        "ARB_AGAINST": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "note": "GMX vs stablecoin - good for volatility arbitrage"
+      }
+    ]
+  },
+  "STABLECOIN_PAIRS": {
+    "description": "Lower volatility, smaller but more frequent arbitrage opportunities",
+    "recommended_pool_fee": [100, 500],
+    "pairs": [
+      {
+        "name": "USDC/USDT",
+        "ARB_FOR": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "ARB_AGAINST": "0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9",
+        "note": "Most stable pair, small but consistent opportunities"
+      },
+      {
+        "name": "DAI/USDC",
+        "ARB_FOR": "0xDA10009cBd5D07dd0CeCc66161FC93D7c9000da1",
+        "ARB_AGAINST": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "note": "Decentralized stablecoin vs centralized"
+      },
+      {
+        "name": "FRAX/USDC",
+        "ARB_FOR": "0x17FC002b466eEc40DaE837Fc4bE5c67993ddBd6F",
+        "ARB_AGAINST": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "note": "Algorithmic stablecoin opportunities"
+      }
+    ]
+  },
+  "LOW_LIQUIDITY_PAIRS": {
+    "description": "Higher risk but potentially higher rewards - use smaller amounts",
+    "recommended_pool_fee": [3000, 10000],
+    "pairs": [
+      {
+        "name": "GNS/WETH",
+        "ARB_FOR": "0x18c11FD286C5EC11c3b683Caa813B77f5163A122",
+        "ARB_AGAINST": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+        "note": "Gains Network - derivatives trading platform"
+      },
+      {
+        "name": "MAGIC/WETH",
+        "ARB_FOR": "0x539bdE0d7Dbd336b79148AA742883198BBF60342",
+        "ARB_AGAINST": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+        "note": "Treasure ecosystem token - NFT/gaming focus"
+      },
+      {
+        "name": "RDNT/WETH",
+        "ARB_FOR": "0x0C4681e6C0235179ec3D4F4fc4DF3d14FDD96017",
+        "ARB_AGAINST": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+        "note": "Radiant Capital - omnichain lending protocol"
+      },
+      {
+        "name": "SYN/WETH",
+        "ARB_FOR": "0x080f6aed32fc474dd5717105dba5ea57268f46eb",
+        "ARB_AGAINST": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+        "note": "Synapse - cross-chain bridge token"
+      },
+      {
+        "name": "MAGIC/USDC",
+        "ARB_FOR": "0x539bdE0d7Dbd336b79148AA742883198BBF60342",
+        "ARB_AGAINST": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "note": "Gaming token vs stablecoin"
+      },
+      {
+        "name": "GNS/USDC",
+        "ARB_FOR": "0x18c11FD286C5EC11c3b683Caa813B77f5163A122",
+        "ARB_AGAINST": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+        "note": "Derivatives platform token vs stablecoin"
+      }
+    ]
+  },
+  "EXPERIMENTAL_PAIRS": {
+    "description": "Higher risk/reward, more volatile arbitrage opportunities",
+    "recommended_pool_fee": [3000, 10000],
+    "pairs": [
+      {
+        "name": "MAGIC/WETH",
+        "ARB_FOR": "0x539bdE0d7Dbd336b79148AA742883198BBF60342",
+        "ARB_AGAINST": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+        "note": "Gaming token with high volatility"
+      },
+      {
+        "name": "RDNT/WETH",
+        "ARB_FOR": "0x3082CC23568eA640225c2467653dB90e9250AaA0",
+        "ARB_AGAINST": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+        "note": "Lending protocol token"
+      },
+      {
+        "name": "DPX/WETH",
+        "ARB_FOR": "0x6C2C06790b3E3E3c38e12Ee22F8183b37a13EE55",
+        "ARB_AGAINST": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+        "note": "Options protocol token - lower liquidity"
+      }
+    ]
+  },
+  "TESTING_STRATEGY": {
+    "beginner": "Start with HIGH_LIQUIDITY_PAIRS using 500 or 3000 pool fee",
+    "intermediate": "Try MEDIUM_LIQUIDITY_PAIRS with 3000 pool fee",
+    "advanced": "Experiment with STABLECOIN_PAIRS (100-500 fee) or EXPERIMENTAL_PAIRS (3000-10000 fee)",
+    "pool_fee_guide": {
+      "100": "0.01% - Ultra-low fee for stablecoin pairs",
+      "500": "0.05% - Low fee for correlated pairs",
+      "3000": "0.3% - Standard fee for most pairs",
+      "10000": "1% - High fee for exotic/volatile pairs"
+    }
+  }
+}

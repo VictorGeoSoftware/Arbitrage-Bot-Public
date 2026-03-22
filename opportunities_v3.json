@@ -1,0 +1,3620 @@
+{
+  "opportunities": [
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": 18
+        },
+        "token1": {
+          "address": "0xfc5A1A6EB076a2C7aD06eD22C90d7E710E35ad0a",
+          "symbol": "GMX",
+          "decimals": 18
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3-10000",
+        "sellTo": "Uniswap V3-10000"
+      },
+      "prices": {
+        "Uniswap V3-10000": 0.003319109401268559,
+        "PancakeSwap V3-10000": 0.0032270179934100075
+      },
+      "priceDifference": 2.8537618335755854,
+      "network": "Arbitrum",
+      "profitDirection": "Buy WETH on PancakeSwap V3-10000, Sell on Uniswap V3-10000",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 375632637,
+      "id": "1756996583574nasizbkdm",
+      "timestamp": "2025-09-04T14:36:23.574Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": 18
+        },
+        "token1": {
+          "address": "0xfc5A1A6EB076a2C7aD06eD22C90d7E710E35ad0a",
+          "symbol": "GMX",
+          "decimals": 18
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3-3000",
+        "sellTo": "Uniswap V3-10000"
+      },
+      "prices": {
+        "Uniswap V3-10000": 0.003319109401268559,
+        "PancakeSwap V3-3000": 0.0032270179934100075
+      },
+      "priceDifference": 2.8537618335755854,
+      "network": "Arbitrum",
+      "profitDirection": "Buy WETH on PancakeSwap V3-3000, Sell on Uniswap V3-10000",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 375632637,
+      "id": "1756996583573ble461zhr",
+      "timestamp": "2025-09-04T14:36:23.573Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": 18
+        },
+        "token1": {
+          "address": "0xfc5A1A6EB076a2C7aD06eD22C90d7E710E35ad0a",
+          "symbol": "GMX",
+          "decimals": 18
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3-500",
+        "sellTo": "Uniswap V3-10000"
+      },
+      "prices": {
+        "Uniswap V3-10000": 0.003319109401268559,
+        "PancakeSwap V3-500": 0.0032270179934100075
+      },
+      "priceDifference": 2.8537618335755854,
+      "network": "Arbitrum",
+      "profitDirection": "Buy WETH on PancakeSwap V3-500, Sell on Uniswap V3-10000",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 375632637,
+      "id": "1756996583572k55wak7am",
+      "timestamp": "2025-09-04T14:36:23.572Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": 18
+        },
+        "token1": {
+          "address": "0xfc5A1A6EB076a2C7aD06eD22C90d7E710E35ad0a",
+          "symbol": "GMX",
+          "decimals": 18
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3-10000",
+        "sellTo": "Uniswap V3-3000"
+      },
+      "prices": {
+        "Uniswap V3-3000": 0.003319109401268559,
+        "PancakeSwap V3-10000": 0.0032270179934100075
+      },
+      "priceDifference": 2.8537618335755854,
+      "network": "Arbitrum",
+      "profitDirection": "Buy WETH on PancakeSwap V3-10000, Sell on Uniswap V3-3000",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 375632637,
+      "id": "1756996583571lhm1z0pe6",
+      "timestamp": "2025-09-04T14:36:23.571Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": 18
+        },
+        "token1": {
+          "address": "0xfc5A1A6EB076a2C7aD06eD22C90d7E710E35ad0a",
+          "symbol": "GMX",
+          "decimals": 18
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3-3000",
+        "sellTo": "Uniswap V3-3000"
+      },
+      "prices": {
+        "Uniswap V3-3000": 0.003319109401268559,
+        "PancakeSwap V3-3000": 0.0032270179934100075
+      },
+      "priceDifference": 2.8537618335755854,
+      "network": "Arbitrum",
+      "profitDirection": "Buy WETH on PancakeSwap V3-3000, Sell on Uniswap V3-3000",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 375632637,
+      "id": "1756996583569l7v454r82",
+      "timestamp": "2025-09-04T14:36:23.569Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": 18
+        },
+        "token1": {
+          "address": "0xfc5A1A6EB076a2C7aD06eD22C90d7E710E35ad0a",
+          "symbol": "GMX",
+          "decimals": 18
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3-500",
+        "sellTo": "Uniswap V3-3000"
+      },
+      "prices": {
+        "Uniswap V3-3000": 0.003319109401268559,
+        "PancakeSwap V3-500": 0.0032270179934100075
+      },
+      "priceDifference": 2.8537618335755854,
+      "network": "Arbitrum",
+      "profitDirection": "Buy WETH on PancakeSwap V3-500, Sell on Uniswap V3-3000",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 375632637,
+      "id": "1756996583568r2cgsgggf",
+      "timestamp": "2025-09-04T14:36:23.568Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": 18
+        },
+        "token1": {
+          "address": "0xfc5A1A6EB076a2C7aD06eD22C90d7E710E35ad0a",
+          "symbol": "GMX",
+          "decimals": 18
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3-10000",
+        "sellTo": "Uniswap V3-500"
+      },
+      "prices": {
+        "Uniswap V3-500": 0.003319109401268559,
+        "PancakeSwap V3-10000": 0.0032270179934100075
+      },
+      "priceDifference": 2.8537618335755854,
+      "network": "Arbitrum",
+      "profitDirection": "Buy WETH on PancakeSwap V3-10000, Sell on Uniswap V3-500",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 375632637,
+      "id": "1756996583566otegisk3l",
+      "timestamp": "2025-09-04T14:36:23.566Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": 18
+        },
+        "token1": {
+          "address": "0xfc5A1A6EB076a2C7aD06eD22C90d7E710E35ad0a",
+          "symbol": "GMX",
+          "decimals": 18
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3-3000",
+        "sellTo": "Uniswap V3-500"
+      },
+      "prices": {
+        "Uniswap V3-500": 0.003319109401268559,
+        "PancakeSwap V3-3000": 0.0032270179934100075
+      },
+      "priceDifference": 2.8537618335755854,
+      "network": "Arbitrum",
+      "profitDirection": "Buy WETH on PancakeSwap V3-3000, Sell on Uniswap V3-500",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 375632637,
+      "id": "1756996583564qoxmdto9q",
+      "timestamp": "2025-09-04T14:36:23.564Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": 18
+        },
+        "token1": {
+          "address": "0xfc5A1A6EB076a2C7aD06eD22C90d7E710E35ad0a",
+          "symbol": "GMX",
+          "decimals": 18
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3-500",
+        "sellTo": "Uniswap V3-500"
+      },
+      "prices": {
+        "Uniswap V3-500": 0.003319109401268559,
+        "PancakeSwap V3-500": 0.0032270179934100075
+      },
+      "priceDifference": 2.8537618335755854,
+      "network": "Arbitrum",
+      "profitDirection": "Buy WETH on PancakeSwap V3-500, Sell on Uniswap V3-500",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 375632637,
+      "id": "17569965835620fsxkf20m",
+      "timestamp": "2025-09-04T14:36:23.562Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Ramses Exchange",
+        "sellTo": "PancakeSwap V3"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00013853328423405235,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 20.077167742110948,
+      "network": "Arbitrum",
+      "profitDirection": "Buy WETH on Ramses Exchange, Sell on PancakeSwap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797028,
+      "id": "17569124064484cmpga5q3",
+      "timestamp": "2025-09-03T15:13:26.448Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Uniswap V3",
+        "sellTo": "PancakeSwap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011536478466011348,
+        "PancakeSwap V3": 0.00013853328423405235
+      },
+      "priceDifference": 20.08281785659086,
+      "network": "Arbitrum",
+      "profitDirection": "Buy WETH on Uniswap V3, Sell on PancakeSwap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797028,
+      "id": "1756912406447wasw9xpao",
+      "timestamp": "2025-09-03T15:13:26.447Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Uniswap V3",
+        "sellTo": "PancakeSwap V3"
+      },
+      "prices": {
+        "Uniswap V3": 8650.980939407165,
+        "PancakeSwap V3": 8673.85884114548
+      },
+      "priceDifference": 0.26445442312906864,
+      "network": "Arbitrum",
+      "profitDirection": "Buy WETH on Uniswap V3, Sell on PancakeSwap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796996,
+      "id": "1756823083111s8o8wfnyb",
+      "timestamp": "2025-09-02T14:24:43.111Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Uniswap V3",
+        "sellTo": "PancakeSwap V3"
+      },
+      "prices": {
+        "Uniswap V3": 8650.980939407165,
+        "PancakeSwap V3": 8673.85884114548
+      },
+      "priceDifference": 0.26445442312906864,
+      "network": "Arbitrum",
+      "profitDirection": "Buy WETH on Uniswap V3, Sell on PancakeSwap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796996,
+      "id": "17568230523540gefa8f2y",
+      "timestamp": "2025-09-02T14:24:12.354Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Uniswap V3",
+        "sellTo": "PancakeSwap V3"
+      },
+      "prices": {
+        "Uniswap V3": 8650.980939407165,
+        "PancakeSwap V3": 8673.85884114548
+      },
+      "priceDifference": 0.26445442312906864,
+      "network": "Arbitrum",
+      "profitDirection": "Buy WETH on Uniswap V3, Sell on PancakeSwap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796989,
+      "id": "17563081107571dpczo37u",
+      "timestamp": "2025-08-27T15:21:50.757Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Uniswap V3",
+        "sellTo": "PancakeSwap V3"
+      },
+      "prices": {
+        "Uniswap V3": 8650.980939407165,
+        "PancakeSwap V3": 8673.85884114548
+      },
+      "priceDifference": 0.26445442312906864,
+      "network": "Arbitrum",
+      "profitDirection": "Buy WETH on Uniswap V3, Sell on PancakeSwap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796989,
+      "id": "17563080806901ocmkvqmg",
+      "timestamp": "2025-08-27T15:21:20.690Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 1.787506641306e-8,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 645325.36722377,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "1756223954607y5m6o9npk",
+      "timestamp": "2025-08-26T15:59:14.607Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 1.787506641306e-8
+      },
+      "priceDifference": 646576.3535977054,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "1756223954605dx9pya5df",
+      "timestamp": "2025-08-26T15:59:14.605Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 1.787506641306e-8,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 645325.36722377,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "17562239245963p4mkb9c3",
+      "timestamp": "2025-08-26T15:58:44.596Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 1.787506641306e-8
+      },
+      "priceDifference": 646576.3535977054,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "1756223924594bi20u5yvr",
+      "timestamp": "2025-08-26T15:58:44.594Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 1.787506641306e-8,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 645325.36722377,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "1756223894571max9nvhmv",
+      "timestamp": "2025-08-26T15:58:14.571Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 1.787506641306e-8
+      },
+      "priceDifference": 646576.3535977054,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "1756223894569t4ey95un4",
+      "timestamp": "2025-08-26T15:58:14.569Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 1.787506641306e-8,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 645325.36722377,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "1756223864558c5j0z7jmd",
+      "timestamp": "2025-08-26T15:57:44.558Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 1.787506641306e-8
+      },
+      "priceDifference": 646576.3535977054,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "1756223864556dbds51oue",
+      "timestamp": "2025-08-26T15:57:44.556Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 1.787506641306e-8,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 645325.36722377,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "17562238345256i6g0pqxe",
+      "timestamp": "2025-08-26T15:57:14.525Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 1.787506641306e-8
+      },
+      "priceDifference": 646576.3535977054,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "1756223834524dljgjq1w4",
+      "timestamp": "2025-08-26T15:57:14.524Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 1.787506641306e-8,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 645325.36722377,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "1756223804527veyt8xg03",
+      "timestamp": "2025-08-26T15:56:44.527Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 1.787506641306e-8
+      },
+      "priceDifference": 646576.3535977054,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "1756223804526dy85fm44i",
+      "timestamp": "2025-08-26T15:56:44.526Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 1.787506641306e-8,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 645325.36722377,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "1756223774494tvcbhhl1v",
+      "timestamp": "2025-08-26T15:56:14.494Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 1.787506641306e-8
+      },
+      "priceDifference": 646576.3535977054,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "175622377449352e1biskn",
+      "timestamp": "2025-08-26T15:56:14.493Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 1.787506641306e-8,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 645325.36722377,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "1756223744481toyk4qlmx",
+      "timestamp": "2025-08-26T15:55:44.481Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 1.787506641306e-8
+      },
+      "priceDifference": 646576.3535977054,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "1756223744471e66rnwaoc",
+      "timestamp": "2025-08-26T15:55:44.471Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 1.787506641306e-8,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 645325.36722377,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "1756223714443pfbd69l3p",
+      "timestamp": "2025-08-26T15:55:14.443Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 1.787506641306e-8
+      },
+      "priceDifference": 646576.3535977054,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "1756223714442clg3x6flg",
+      "timestamp": "2025-08-26T15:55:14.442Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 1.787506641306e-8,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 645325.36722377,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "1756223684427shl1u73rv",
+      "timestamp": "2025-08-26T15:54:44.427Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 1.787506641306e-8
+      },
+      "priceDifference": 646576.3535977054,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797009,
+      "id": "175622368442637pgps8iv",
+      "timestamp": "2025-08-26T15:54:44.426Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 3.414889206457e-7,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 33684.467390578575,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223654397brxyak9o5",
+      "timestamp": "2025-08-26T15:54:14.397Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 3.414889206457e-7
+      },
+      "priceDifference": 33749.94964538686,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223654396oorwua0mf",
+      "timestamp": "2025-08-26T15:54:14.396Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 3.414889206457e-7,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 33684.467390578575,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223624366yyaydx94z",
+      "timestamp": "2025-08-26T15:53:44.366Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 3.414889206457e-7
+      },
+      "priceDifference": 33749.94964538686,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "17562236243654rsitb9e8",
+      "timestamp": "2025-08-26T15:53:44.365Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 3.414889206457e-7,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 33684.467390578575,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223594347nt07qvfin",
+      "timestamp": "2025-08-26T15:53:14.347Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 3.414889206457e-7
+      },
+      "priceDifference": 33749.94964538686,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223594345ytyd09c6v",
+      "timestamp": "2025-08-26T15:53:14.345Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 3.414889206457e-7,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 33684.467390578575,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "17562235643150z2in1a9x",
+      "timestamp": "2025-08-26T15:52:44.315Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 3.414889206457e-7
+      },
+      "priceDifference": 33749.94964538686,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223564314navkrvqzo",
+      "timestamp": "2025-08-26T15:52:44.314Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 3.414889206457e-7,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 33684.467390578575,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "17562235343089855iwdxn",
+      "timestamp": "2025-08-26T15:52:14.308Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 3.414889206457e-7
+      },
+      "priceDifference": 33749.94964538686,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "17562235343077l333ubdu",
+      "timestamp": "2025-08-26T15:52:14.307Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 3.414889206457e-7,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 33684.467390578575,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223504279eoipzk50o",
+      "timestamp": "2025-08-26T15:51:44.279Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 3.414889206457e-7
+      },
+      "priceDifference": 33749.94964538686,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223504279ywtnecxhv",
+      "timestamp": "2025-08-26T15:51:44.279Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 3.414889206457e-7,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 33684.467390578575,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223474250qkgkw61v7",
+      "timestamp": "2025-08-26T15:51:14.250Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 3.414889206457e-7
+      },
+      "priceDifference": 33749.94964538686,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "175622347424836kzetj8q",
+      "timestamp": "2025-08-26T15:51:14.248Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 3.414889206457e-7,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 33684.467390578575,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223444250mkc2degn8",
+      "timestamp": "2025-08-26T15:50:44.250Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 3.414889206457e-7
+      },
+      "priceDifference": 33749.94964538686,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "17562234442495xbocv7gd",
+      "timestamp": "2025-08-26T15:50:44.249Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 3.414889206457e-7,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 33684.467390578575,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223414215965xh5no2",
+      "timestamp": "2025-08-26T15:50:14.215Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 3.414889206457e-7
+      },
+      "priceDifference": 33749.94964538686,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223414214s43in10hn",
+      "timestamp": "2025-08-26T15:50:14.214Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 3.414889206457e-7,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 33684.467390578575,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223384199tyxy6bhr0",
+      "timestamp": "2025-08-26T15:49:44.199Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 3.414889206457e-7
+      },
+      "priceDifference": 33749.94964538686,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "17562233841986ym6194fg",
+      "timestamp": "2025-08-26T15:49:44.198Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 3.414889206457e-7,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 33684.467390578575,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223354165mk7ptkl75",
+      "timestamp": "2025-08-26T15:49:14.165Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 3.414889206457e-7
+      },
+      "priceDifference": 33749.94964538686,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "17562233541642mm1g3w9b",
+      "timestamp": "2025-08-26T15:49:14.164Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 3.414889206457e-7,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 33684.467390578575,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223324137dalxt3jus",
+      "timestamp": "2025-08-26T15:48:44.137Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 3.414889206457e-7
+      },
+      "priceDifference": 33749.94964538686,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223324136jpnbd0mna",
+      "timestamp": "2025-08-26T15:48:44.136Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 3.414889206457e-7,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 33684.467390578575,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223294110v231vlbqc",
+      "timestamp": "2025-08-26T15:48:14.110Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 3.414889206457e-7
+      },
+      "priceDifference": 33749.94964538686,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223294109fp942khg2",
+      "timestamp": "2025-08-26T15:48:14.109Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 3.414889206457e-7,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 33684.467390578575,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "175622326407512pyzwgrf",
+      "timestamp": "2025-08-26T15:47:44.075Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 3.414889206457e-7
+      },
+      "priceDifference": 33749.94964538686,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223264074gu6bwb19j",
+      "timestamp": "2025-08-26T15:47:44.074Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 3.414889206457e-7,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 33684.467390578575,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223234046jpjio1mx7",
+      "timestamp": "2025-08-26T15:47:14.046Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 3.414889206457e-7
+      },
+      "priceDifference": 33749.94964538686,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797006,
+      "id": "1756223234045thqrg9pst",
+      "timestamp": "2025-08-26T15:47:14.045Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00009597422461184091,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 20.20958075419697,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797003,
+      "id": "1756223204042tfrpjhejo",
+      "timestamp": "2025-08-26T15:46:44.042Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.00009597422461184091
+      },
+      "priceDifference": 20.44257523377069,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797003,
+      "id": "1756223204041cvroo0eum",
+      "timestamp": "2025-08-26T15:46:44.041Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00009597422461184091,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 20.20958075419697,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797003,
+      "id": "1756223173987oscmqwfnw",
+      "timestamp": "2025-08-26T15:46:13.988Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.00009597422461184091
+      },
+      "priceDifference": 20.44257523377069,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797003,
+      "id": "17562231739868flsifdev",
+      "timestamp": "2025-08-26T15:46:13.986Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00009597422461184091,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 20.20958075419697,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797000,
+      "id": "1756223143979c9v3go4og",
+      "timestamp": "2025-08-26T15:45:43.979Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.00009597422461184091
+      },
+      "priceDifference": 20.44257523377069,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797000,
+      "id": "1756223143978xy6zhtola",
+      "timestamp": "2025-08-26T15:45:43.978Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00009597422461184091,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 20.20958075419697,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797000,
+      "id": "17562231139519a6oi0sxs",
+      "timestamp": "2025-08-26T15:45:13.951Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.00009597422461184091
+      },
+      "priceDifference": 20.44257523377069,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370797000,
+      "id": "1756223113950c84tdk19r",
+      "timestamp": "2025-08-26T15:45:13.950Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00010380275379220822,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 11.143692072883477,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796997,
+      "id": "17562230839243vbo4vj6e",
+      "timestamp": "2025-08-26T15:44:43.924Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.00010380275379220822
+      },
+      "priceDifference": 11.359114724971208,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796997,
+      "id": "1756223083923c9fxu2dfo",
+      "timestamp": "2025-08-26T15:44:43.923Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00011049815363894389,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 4.409177202146742,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "175622305389155nm50d19",
+      "timestamp": "2025-08-26T15:44:13.891Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.00011049815363894389
+      },
+      "priceDifference": 4.611546778284585,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756223053890nl8akpyde",
+      "timestamp": "2025-08-26T15:44:13.890Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00011049815363894389,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 4.409177202146742,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756223023858b1utwa225",
+      "timestamp": "2025-08-26T15:43:43.858Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.00011049815363894389
+      },
+      "priceDifference": 4.611546778284585,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756223023857r5nyj6try",
+      "timestamp": "2025-08-26T15:43:43.857Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00011049815363894389,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 4.409177202146742,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "17562229938288umnyu214",
+      "timestamp": "2025-08-26T15:43:13.828Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.00011049815363894389
+      },
+      "priceDifference": 4.611546778284585,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756222993827qpi26xt59",
+      "timestamp": "2025-08-26T15:43:13.827Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00011049815363894389,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 4.409177202146742,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756222963796l20fjg7c6",
+      "timestamp": "2025-08-26T15:42:43.796Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.00011049815363894389
+      },
+      "priceDifference": 4.611546778284585,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756222963796lkl97halg",
+      "timestamp": "2025-08-26T15:42:43.796Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00011049815363894389,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 4.409177202146742,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756222933771n7thpcw5f",
+      "timestamp": "2025-08-26T15:42:13.771Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.00011049815363894389
+      },
+      "priceDifference": 4.611546778284585,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "17562229337711nv8ob112",
+      "timestamp": "2025-08-26T15:42:13.771Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00011049815363894389,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 4.409177202146742,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756222903753hwbnq984c",
+      "timestamp": "2025-08-26T15:41:43.753Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.00011049815363894389
+      },
+      "priceDifference": 4.611546778284585,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756222903752ndsmdq3o0",
+      "timestamp": "2025-08-26T15:41:43.752Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00011049815363894389,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 4.409177202146742,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756222873724cqy35e8ht",
+      "timestamp": "2025-08-26T15:41:13.724Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.00011049815363894389
+      },
+      "priceDifference": 4.611546778284585,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756222873723hfhy1ql7p",
+      "timestamp": "2025-08-26T15:41:13.723Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00011049815363894389,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 4.409177202146742,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756222843693cmgjby23f",
+      "timestamp": "2025-08-26T15:40:43.693Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.00011049815363894389
+      },
+      "priceDifference": 4.611546778284585,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "17562228436927n2979a1l",
+      "timestamp": "2025-08-26T15:40:43.692Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00011049815363894389,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 4.409177202146742,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "17562228136659bbami05a",
+      "timestamp": "2025-08-26T15:40:13.665Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.00011049815363894389
+      },
+      "priceDifference": 4.611546778284585,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756222813664udleng9no",
+      "timestamp": "2025-08-26T15:40:13.664Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00011049815363894389,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 4.409177202146742,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756222783635ykzl8op9a",
+      "timestamp": "2025-08-26T15:39:43.635Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.00011049815363894389
+      },
+      "priceDifference": 4.611546778284585,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756222783635qlq30fhg6",
+      "timestamp": "2025-08-26T15:39:43.635Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00011049815363894389,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 4.409177202146742,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756222753619b41bgzpfg",
+      "timestamp": "2025-08-26T15:39:13.619Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.00011049815363894389
+      },
+      "priceDifference": 4.611546778284585,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756222753619l8daq3uy1",
+      "timestamp": "2025-08-26T15:39:13.619Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Ramses Exchange"
+      },
+      "prices": {
+        "PancakeSwap V3": 0.00011049815363894389,
+        "Ramses Exchange": 0.00011537021303798528
+      },
+      "priceDifference": 4.409177202146742,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Ramses Exchange",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756222723589hcf0qynkw",
+      "timestamp": "2025-08-26T15:38:43.589Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.00011049815363894389
+      },
+      "priceDifference": 4.611546778284585,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796994,
+      "id": "1756222723589y1mv3d7um",
+      "timestamp": "2025-08-26T15:38:43.589Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.000115299870386122
+      },
+      "priceDifference": 0.2549502406534685,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796991,
+      "id": "1756222693561ko8rr03y2",
+      "timestamp": "2025-08-26T15:38:13.561Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.000115299870386122
+      },
+      "priceDifference": 0.2549502406534685,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796988,
+      "id": "1756222663551uzfcgv06l",
+      "timestamp": "2025-08-26T15:37:43.551Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.000115299870386122
+      },
+      "priceDifference": 0.2549502406534685,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796988,
+      "id": "17562226335283etop4u60",
+      "timestamp": "2025-08-26T15:37:13.528Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.000115299870386122
+      },
+      "priceDifference": 0.2549502406534685,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796988,
+      "id": "1756222603509tpf7udrs5",
+      "timestamp": "2025-08-26T15:36:43.509Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.000115299870386122
+      },
+      "priceDifference": 0.2549502406534685,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796988,
+      "id": "17562225734550l7c2gtvq",
+      "timestamp": "2025-08-26T15:36:13.455Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011559382768314456,
+        "PancakeSwap V3": 0.000115299870386122
+      },
+      "priceDifference": 0.2549502406534685,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796978,
+      "id": "17557893065657t1cejamy",
+      "timestamp": "2025-08-21T15:15:06.565Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Ramses Exchange",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011568815377680725,
+        "Ramses Exchange": 0.00011543119303044834
+      },
+      "priceDifference": 0.22260945210115907,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Ramses Exchange, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796859,
+      "id": "17557892775322jp7c3ruh",
+      "timestamp": "2025-08-21T15:14:37.532Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011568815377680725,
+        "PancakeSwap V3": 0.00011545525742186049
+      },
+      "priceDifference": 0.20172000838020362,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796859,
+      "id": "17557892775314rj6pa1h9",
+      "timestamp": "2025-08-21T15:14:37.531Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Ramses Exchange",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011568815377680725,
+        "Ramses Exchange": 0.00011543119303044834
+      },
+      "priceDifference": 0.22260945210115907,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Ramses Exchange, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796739,
+      "id": "1755789246922acrsgsxhn",
+      "timestamp": "2025-08-21T15:14:06.922Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011568815377680725,
+        "PancakeSwap V3": 0.00011545525742186049
+      },
+      "priceDifference": 0.20172000838020362,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796739,
+      "id": "1755789246922qtvlu98mw",
+      "timestamp": "2025-08-21T15:14:06.922Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Ramses Exchange",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011568815377680725,
+        "Ramses Exchange": 0.00011543119303044834
+      },
+      "priceDifference": 0.22260945210115907,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Ramses Exchange, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796619,
+      "id": "17557892166993d33vuyhl",
+      "timestamp": "2025-08-21T15:13:36.699Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011568815377680725,
+        "PancakeSwap V3": 0.00011545525742186049
+      },
+      "priceDifference": 0.20172000838020362,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796619,
+      "id": "1755789216698ct2n81sek",
+      "timestamp": "2025-08-21T15:13:36.698Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "Ramses Exchange",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011568815377680725,
+        "Ramses Exchange": 0.00011543119303044834
+      },
+      "priceDifference": 0.22260945210115907,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on Ramses Exchange, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796495,
+      "id": "17557891858598r4vlywki",
+      "timestamp": "2025-08-21T15:13:05.859Z"
+    },
+    {
+      "tokenPair": {
+        "token0": {
+          "address": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+          "symbol": "ARB",
+          "decimals": "18"
+        },
+        "token1": {
+          "address": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+          "symbol": "WETH",
+          "decimals": "18"
+        }
+      },
+      "exchanges": {
+        "buyFrom": "PancakeSwap V3",
+        "sellTo": "Uniswap V3"
+      },
+      "prices": {
+        "Uniswap V3": 0.00011568815377680725,
+        "PancakeSwap V3": 0.00011545525742186049
+      },
+      "priceDifference": 0.20172000838020362,
+      "network": "Arbitrum",
+      "profitDirection": "Buy ARB on PancakeSwap V3, Sell on Uniswap V3",
+      "estimatedGas": {
+        "limit": 600000,
+        "price": 1e-8
+      },
+      "blockNumber": 370796495,
+      "id": "17557891858575s733292c",
+      "timestamp": "2025-08-21T15:13:05.857Z"
+    }
+  ]
+}
